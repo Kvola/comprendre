@@ -1,5 +1,10 @@
 # Journal des versions
 
+## 1.6.3 (build 12) — 9 décembre 2026
+
+- **Bandeau de mise à jour** annoncé par le lecteur d'écran (TalkBack) dès qu'il paraît ; il était jusqu'ici ignoré.
+- Le bandeau de mise à jour ne revient plus une fois la nouvelle version installée (serveur qui annonce le numéro propre à un type de téléphone).
+
 ## 1.6.2 (build 11) — 15 novembre 2026
 
 - **Mises à jour** : l'application se déclare au serveur par un identifiant tiré au hasard à l'installation (rien sur la personne ni le téléphone ; le serveur n'en garde qu'une empreinte), pour compter les installations actives et savoir quelles versions tournent encore avant d'en rendre une obligatoire.
